@@ -1,0 +1,22 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyd
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large local dataset archives
+*.zip
+
+# ML artifacts generated during training
+task3_outputs/*.keras
+task3_outputs/*.h5
+task3_outputs/*.ckpt
+task3_outputs/checkpoints/

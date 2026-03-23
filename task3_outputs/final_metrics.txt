@@ -1,0 +1,8 @@
+Final Metrics
+========================================
+Final Training Loss: 0.0976
+Final Training Accuracy: 0.9524
+Final Validation Loss: 0.0340
+Final Validation Accuracy: 1.0000
+Test Loss: 0.1019
+Test Accuracy: 0.9565

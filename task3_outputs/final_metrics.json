@@ -1,0 +1,31 @@
+{
+  "dataset": "Iris (from uploaded zip)",
+  "samples_total": 150,
+  "features": 4,
+  "classes": [
+    "setosa",
+    "versicolor",
+    "virginica"
+  ],
+  "train_samples": 105,
+  "validation_samples": 22,
+  "test_samples": 23,
+  "final_train_loss": 0.09756642580032349,
+  "final_train_accuracy": 0.9523809552192688,
+  "final_validation_loss": 0.03395279496908188,
+  "final_validation_accuracy": 1.0,
+  "test_loss": 0.10194777697324753,
+  "test_accuracy": 0.95652174949646,
+  "normalization_mean": [
+    5.884763240814209,
+    3.0057144165039062,
+    3.900951623916626,
+    1.2276191711425781
+  ],
+  "normalization_std": [
+    0.8378863334655762,
+    0.39250800013542175,
+    1.7131699323654175,
+    0.7257830500602722
+  ]
+}
